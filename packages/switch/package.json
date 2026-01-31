@@ -37,7 +37,7 @@
   "license": "Apache-2.0",
   "devDependencies": {
     "@orama/plugin-secure-proxy": "workspace:*",
-    "tsup": "^7.2.0",
+    "tsup": "^8.3.5",
     "tsx": "^4.19.0"
   }
 }

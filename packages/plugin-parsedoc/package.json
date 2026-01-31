@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@orama/orama": "workspace:*",
-    "glob": "^8.1.0",
+    "glob": "^9.0.0",
     "hast-util-from-html": "^1.0.1",
     "hast-util-from-string": "^2.0.0",
     "hast-util-to-html": "^8.0.4",
