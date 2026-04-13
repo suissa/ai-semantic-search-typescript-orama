@@ -21,7 +21,7 @@
     "@orama/plugin-docusaurus-v3": "workspace:*",
     "clsx": "^2.0.0",
     "jsdom": "^23.0.1",
-    "markdown-it": "^13.0.2",
+    "markdown-it": "^14.1.1",
     "pako": "^2.1.0",
     "prism-react-renderer": "^2.3.0",
     "react": "^18.2.0",
